@@ -21,6 +21,11 @@ def index() -> rx.Component:
                     class_name="px-8 py-4 bg-white text-gray-700 rounded-xl font-semibold shadow-sm border border-gray-200 hover:bg-gray-50 hover:shadow-md active:scale-95 transition-all duration-200 ease-in-out",
                 ),
                 rx.el.button(
+                    rx.icon("rotate-cw", class_name="h-5 w-5"),
+                    on_click=CounterState.reset_count,
+                    class_name="px-8 py-4 bg-white text-gray-700 rounded-xl font-semibold shadow-sm border border-gray-200 hover:bg-gray-50 hover:shadow-md active:scale-95 transition-all duration-200 ease-in-out",
+                ),
+                rx.el.button(
                     rx.icon("plus", class_name="h-5 w-5"),
                     on_click=CounterState.increment,
                     class_name="px-8 py-4 bg-teal-500 text-white rounded-xl font-semibold shadow-md hover:bg-teal-600 hover:shadow-lg active:scale-95 transition-all duration-200 ease-in-out",

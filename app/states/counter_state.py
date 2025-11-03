@@ -15,3 +15,8 @@ class CounterState(rx.State):
     def decrement(self):
         """Decrement the count."""
         self.count -= 1
+
+    @rx.event
+    def reset_count(self):
+        """Reset the count to zero."""
+        self.count = 0
